@@ -1,0 +1,235 @@
+{
+    "tshirt": [
+        {
+            "nome": "T-shirt Beige",
+            "descrizione": "T-shirt in cotone 100%, disponibile in varie taglie.",
+            "prezzo": 19.99,
+            "colori": [
+                "Beige",
+                "Grigia"
+            ],
+            "taglie": [
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "immagini": {
+                "Beige": "img\/maglia1_beige.jpg",
+                "Grigia": "img\/maglia1_grigia.jpg"
+            }
+        },
+        {
+            "nome": "T-shirt Blu",
+            "descrizione": "T-shirt in cotone 100%, disponibile in varie taglie.",
+            "prezzo": 19.99,
+            "colori": [
+                "Blu",
+                "Rossa"
+            ],
+            "taglie": [
+                "M",
+                "L",
+                "XL"
+            ],
+            "immagini": {
+                "Blu": "img\/maglia2_blu.jpg",
+                "Rossa": "img\/maglia2_rossa.jpg"
+            }
+        },
+        {
+            "nome": "T-shirt Blu",
+            "descrizione": "T-shirt in cotone 100%, disponibile in varie taglie.",
+            "prezzo": 19.99,
+            "colori": [
+                "Blu",
+                "Azzurra",
+                "Bianca",
+                "Marrone",
+                "Petrolio"
+            ],
+            "taglie": [
+                "M",
+                "L",
+                "XL"
+            ],
+            "immagini": {
+                "Blu": "img\/maglia2_blu.jpg",
+                "Azzurra": "img\/maglia3_azzurra.jpg",
+                "Bianca": "img\/maglia3_bianca.jpg",
+                "Marrone": "img\/maglia3_marrone.jpg",
+                "Petrolio": "img\/maglia3_petrolio.jpg"
+            }
+        }
+    ],
+    "pantaloni": [
+        {
+            "nome": "Jeans Grigio",
+            "descrizione": "Denim elasticizzato, perfetto per ogni outfit.",
+            "prezzo": 49.99,
+            "colori": [
+                "Grigio",
+                "Azzurro"
+            ],
+            "taglie": [
+                "30",
+                "32",
+                "34",
+                "36"
+            ],
+            "immagini": {
+                "Grigio": "img\/jeans1.jpg",
+                "Azzurro": "img\/jeans1_verde.jpg"
+            }
+        },
+        {
+            "nome": "Jeans Azzurro",
+            "descrizione": "Denim elasticizzato, perfetto per ogni outfit.",
+            "prezzo": 49.99,
+            "colori": [
+                "Azzurro",
+                "Blu"
+            ],
+            "taglie": [
+                "30",
+                "32",
+                "34",
+                "36"
+            ],
+            "immagini": {
+                "Azzurro": "img\/jeans2.jpg",
+                "Blu": "img\/jeans3.jpg"
+            }
+        },
+        {
+            "nome": "Pantalone Elegante",
+            "descrizione": "Denim elasticizzato, perfetto per ogni outfit.",
+            "prezzo": 49.99,
+            "colori": [
+                "Beige",
+                "Verde",
+                "Viola"
+            ],
+            "taglie": [
+                "30",
+                "32",
+                "34",
+                "36"
+            ],
+            "immagini": {
+                "Beige": "img\/pantaloni1_beige.jpg",
+                "Verde": "img\/pantaloni1_verde.jpg",
+                "Viola": "img\/pantaloni1_viola.jpg"
+            }
+        },
+        {
+            "nome": "Pantalone",
+            "descrizione": "Denim elasticizzato, perfetto per ogni outfit.",
+            "prezzo": 49.99,
+            "colori": [
+                "Beige",
+                "Grigio"
+            ],
+            "taglie": [
+                "30",
+                "32",
+                "34",
+                "36"
+            ],
+            "immagini": {
+                "Beige": "img\/pantalone2.jpg",
+                "Grigio": "img\/pantalone2_grigio.jpg"
+            }
+        }
+    ],
+    "cappotti": [
+        {
+            "nome": "Cappotto",
+            "descrizione": "Denim elasticizzato, perfetto per ogni outfit.",
+            "prezzo": 49.99,
+            "colori": [
+                "Beige",
+                "Grigio"
+            ],
+            "taglie": [
+                "M",
+                "L",
+                "XL"
+            ],
+            "immagini": {
+                "Beige": "img\/cappotto1_beige.jpg",
+                "Grigio": "img\/cappotto1_grigio.jpg"
+            }
+        },
+        {
+            "nome": "Cappotto",
+            "descrizione": "Denim elasticizzato, perfetto per ogni outfit.",
+            "prezzo": 49.99,
+            "colori": [
+                "Verde",
+                "Marrone"
+            ],
+            "taglie": [
+                "M",
+                "L",
+                "XL"
+            ],
+            "immagini": {
+                "Verde": "img\/cappotto2.jpg",
+                "Marrone": "img\/cappotto3.jpg"
+            }
+        }
+    ],
+    "accessori": [
+        {
+            "nome": "Cintura in pelle",
+            "descrizione": "Denim elasticizzato, perfetto per ogni outfit.",
+            "prezzo": 49.99,
+            "colori": [
+                "Nera",
+                "Marrone"
+            ],
+            "taglie": [
+                "M",
+                "L",
+                "XL"
+            ],
+            "immagini": {
+                "Nera": "img\/cintura1.jpg",
+                "Marrone": "img\/cintura2.jpg"
+            }
+        },
+        {
+            "nome": "Orecchini",
+            "descrizione": "Denim elasticizzato, perfetto per ogni outfit.",
+            "prezzo": 49.99,
+            "colori": [
+                "Fiore",
+                "Punta"
+            ],
+            "taglie": [
+                "One size"
+            ],
+            "immagini": {
+                "Fiore": "img\/orecchini1.jpg",
+                "Punta": "img\/orecchini2.jpg"
+            }
+        },
+        {
+            "nome": "Borsa in pelle",
+            "descrizione": "Denim elasticizzato, perfetto per ogni outfit.",
+            "prezzo": 49.99,
+            "colori": [
+                "Nera",
+                "Marrone"
+            ],
+            "taglie": [
+                "One size"
+            ],
+            "immagini": {
+                "Nera": "img\/borsa1.jpg",
+                "Marrone": "img\/borsa2.jpg"
+            }
+        }
+    ]
+}

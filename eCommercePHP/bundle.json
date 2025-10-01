@@ -1,0 +1,154 @@
+{
+    "bundle_1": {
+        "nome": "Bundle Casual T-shirt e Pantaloni",
+        "prodotti": [
+            {
+                "nome": "T-shirt Beige",
+                "prezzo": 19.99,
+                "colori": ["Beige", "Grigia"],
+                "taglie": ["S", "M", "L", "XL"],
+                "immagini": {
+                    "Beige": "img/maglia1_beige.jpg", 
+                    "Grigia": "img/maglia1_grigia.jpg"
+                }
+            },
+            {
+                "nome": "Jeans Grigio",
+                "prezzo": 49.99,
+                "colori": ["Grigio", "Azzurro"],
+                "taglie": ["30", "32", "34", "36"], 
+                "immagini": {
+                    "Grigio": "img/jeans1.jpg", 
+        "Azzurro": "img/jeans1_verde.jpg"
+                }
+            }
+        ],
+        "prezzo_bundle": 59.99,
+        "prezzo_sconto": 69.98,
+        "sconto_percentuale": 15,
+        "descrizione": "Combina la T-shirt Beige in cotone con i Jeans Grigi, un outfit casual ideale per ogni occasione."
+    },
+    "bundle_2": {
+        "nome": "Bundle Elegante con Cappotto e Pantalone",
+        "prodotti": [
+            {
+                "nome": "Pantalone Elegante",
+                "prezzo": 49.99,
+                "colori": ["Beige", "Verde", "Viola"],
+      "taglie": ["30", "32", "34", "36"], 
+                "immagini": {
+                   "Beige": "img/pantaloni1_beige.jpg", 
+        "Verde": "img/pantaloni1_verde.jpg", 
+         "Viola": "img/pantaloni1_viola.jpg"
+                }
+            },
+            {
+                "nome": "Cappotto",
+                "prezzo": 49.99,
+                "colori": ["Beige", "Grigio"],
+                "taglie": ["M", "L", "XL"],
+                "immagini": {
+                  "Beige": "img/cappotto1_beige.jpg", 
+                  "Grigio": "img/cappotto1_grigio.jpg"
+            }
+        }
+        ],
+        "prezzo_bundle": 89.99,
+        "prezzo_sconto": 99.98,
+        "sconto_percentuale": 10,
+        "descrizione": "Eleganza per l'inverno! Abbina il Pantalone Elegante Beige con il Cappotto Beige per un look raffinato."
+    },
+    "bundle_3": {
+        "nome": "Bundle Completo: T-shirt + Pantaloni + Accessori",
+        "prodotti": [
+            {
+                "nome": "T-shirt Blu",
+                "prezzo": 19.99,
+                "colori": ["Blu", "Rossa"],
+      "taglie": ["M", "L", "XL"], 
+      "immagini": {
+        "Blu": "img/maglia2_blu.jpg", 
+        "Rossa": "img/maglia2_rossa.jpg"
+      }
+            },
+            {
+                "nome": "Jeans Azzurro",
+                "prezzo": 49.99,
+                "colori": ["Azzurro", "Blu"],
+      "taglie": ["30", "32", "34", "36"], 
+      "immagini": {
+        "Azzurro": "img/jeans2.jpg", 
+        "Blu": "img/jeans3.jpg"
+      }
+            },
+            {
+                "nome": "Cintura in pelle (Nera)",
+                "prezzo": 49.99,
+                "colori": ["Nera", "Marrone"],
+      "taglie": ["M", "L", "XL"],
+      "immagini": {
+        "Nera": "img/cintura1.jpg", 
+        "Marrone": "img/cintura2.jpg"
+         
+      }
+            }
+        ],
+        "prezzo_bundle": 119.99,
+        "prezzo_sconto": 139.97,
+        "sconto_percentuale": 15,
+        "descrizione": "Un completo casual con T-shirt Blu, Jeans Azzurri e una Cintura in pelle Nera per un look fresco e pratico."
+    },
+    
+    "bundle_4": {
+        "nome": "Bundle Trendy con Accessori",
+        "prodotti": [
+            {
+                "nome": "T-shirt Blu",
+                "prezzo": 19.99,
+                "colori": ["Blu", "Rossa"],
+      "taglie": ["M", "L", "XL"], 
+      "immagini": {
+        "Blu": "img/maglia2_blu.jpg", 
+        "Rossa": "img/maglia2_rossa.jpg"
+      }
+            },
+            {
+                "nome": "Pantalone Beige",
+                "prezzo": 49.99,
+                "colori": ["Beige", "Grigio"],
+      "taglie": ["30", "32", "34", "36"], 
+      "immagini": {
+        "Beige": "img/pantalone2.jpg", 
+        "Grigio": "img/pantalone2_grigio.jpg"
+         
+      }
+            },
+            {
+                "nome": "Orecchini (Fiore)",
+                "prezzo": 49.99,
+                "colori": ["Fiore", "Punta"],
+      "taglie": ["One size"],
+      "immagini": {
+        "Fiore": "img/orecchini1.jpg", 
+        "Punta": "img/orecchini2.jpg"
+         
+      }
+            },
+            {
+                "nome": "Borsa in pelle (Nera)",
+                "prezzo": 49.99,
+               "colori": ["Nera", "Marrone"],
+      "taglie": ["One size"],
+      "immagini": {
+        "Nera": "img/borsa1.jpg", 
+        "Marrone": "img/borsa3.jpg"
+         
+      }
+            }
+        ],
+        "prezzo_bundle": 159.99,
+        "prezzo_sconto": 179.95,
+        "sconto_percentuale": 12,
+        "descrizione": "Per un look trendy e completo, abbina la T-shirt Blu con i Pantaloni Beige, aggiungi gli Orecchini Fiore e una Borsa Nera in pelle."
+    }
+}
